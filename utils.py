@@ -4,6 +4,8 @@ import sys
 # If you want to install matplotlib from within a Python script, use:
 
 subprocess.check_call([sys.executable, "-m", "pip", "install", "matplotlib"])
+# Install networkx
+subprocess.check_call([sys.executable, "-m", "pip", "install", "networkx"])
 from matplotlib import pyplot as plt
 import networkx as nx
 
