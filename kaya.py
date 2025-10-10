@@ -1,1 +1,1 @@
-prınt(x)
+print(x)
