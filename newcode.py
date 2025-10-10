@@ -66,3 +66,14 @@ class Noeud:
     def __repr__(self) -> str:
         return f"Noeud(valeur={self.valeur!r}, enfants={self.enfants!r})"
     
+if __name__ == "__main__":
+    # mul(3, sin(x))
+    x = Noeud("x")
+    sinx = Noeud("sin", [x])
+    expr = Noeud("mul", [Noeud(3), sinx])
+    print(expr.vers_polonais())  # -> mul(3, sin(x))
+
+    # exp(add(2, y))
+    y = Noeud("y")
+    expr2 = Noeud("exp", [Noeud("add", [Noeud(2), y])])
+    print(expr2)  # -> exp(add(2, y))
